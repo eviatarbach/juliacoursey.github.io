@@ -4,8 +4,8 @@ author: Julia Coursey
 
 # For a user site (repo named <username>.github.io) or a custom domain, leave baseurl empty.
 # For a project site (e.g. github.com/<username>/website), set baseurl: "/website".
-url: "https://juliacoursey.com"
-baseurl: ""
+url: "https://eviatarbach.com"
+baseurl: "/juliacoursey.github.io"
 
 # Top navigation, in order
 navigation:

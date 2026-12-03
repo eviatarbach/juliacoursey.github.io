@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero__image" style="background-image: url('{{ page.hero_image | relative_url }}');" role="img" aria-label="{{ page.hero_image_alt }}"></div>
+  <div class="hero__title">
+    <h1>{{ site.title }}</h1>
+  </div>
+</section>
+
+<section class="about">
+  <div class="about__text">
+    <h2>{{ page.about_heading | default: "About Me" }}</h2>
+    <div class="prose">
+      {{ content }}
+    </div>
+  </div>
+  <div class="about__image" style="background-image: url('{{ page.about_image | relative_url }}');" role="img" aria-label="{{ page.about_image_alt }}"></div>
+</section>

@@ -1,0 +1,230 @@
+/* Julia Coursey — replica of the original site's look */
+
+:root {
+  --gold-dark: #966e00;   /* logo, links */
+  --gold: #bd8a00;        /* section headings */
+  --gold-bright: #f5b300; /* buttons, active nav underline */
+  --ink: #1b1b1b;
+  --text: #5e5e5e;
+  --black: #161616;
+  --off-white: #f7f7f7;
+  --grey-bg: #f6f6f6;
+  --footer-text: #a4a4a4;
+  --serif: "Josefin Slab", Rockwell, Georgia, serif;
+  --sans: "Josefin Sans", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: #fff;
+}
+
+a { color: var(--gold-dark); text-decoration: underline; }
+a:hover { color: var(--gold); }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; margin: 0; }
+
+/* ---------- Header ---------- */
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e2e2e2;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 48px;
+}
+
+.site-logo {
+  font-family: var(--serif);
+  font-size: 32px;
+  line-height: 1.25;
+  color: var(--gold-dark);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-logo:hover { color: var(--gold-dark); }
+
+.site-nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav a {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.063em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  padding: 4px 0 6px;
+  border-bottom: 1px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a.is-active { border-bottom-color: var(--gold-dark); color: var(--ink); }
+
+/* ---------- Hero (home) ---------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: min(75vh, 700px);
+  background: var(--black);
+}
+
+.hero__image {
+  background-size: cover;
+  background-position: 50% 50%;
+  min-height: 320px;
+}
+
+.hero__title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.hero__title h1 {
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--off-white);
+}
+
+/* ---------- About (home) ---------- */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+}
+
+.about__text {
+  padding: 56px 9% 72px;
+}
+
+.about__text h2 {
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--gold);
+  margin-bottom: 40px;
+}
+
+.prose { max-width: 32em; }
+.prose p { margin: 0 0 24px; }
+.prose p:last-child { margin-bottom: 0; }
+
+.about__image {
+  background-size: cover;
+  background-position: 100% 55%;
+  min-height: 360px;
+}
+
+/* ---------- Publications ---------- */
+
+.publications {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 48px 72px;
+}
+
+.page-title {
+  font-size: 44px;
+  font-weight: 400;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.publications__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.publications__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.publications__list {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.publications__list h2 {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 22px;
+}
+
+.publications__list h2:not(:first-child) { margin-top: 44px; }
+
+.pub { margin-bottom: 22px; }
+.pub p { margin: 0; overflow-wrap: anywhere; }
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background: var(--black);
+  color: var(--footer-text);
+}
+
+.site-footer__inner {
+  padding: 40px 48px;
+}
+
+.site-footer p { margin: 0; font-size: 14px; }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 767px) {
+  .site-header__inner { padding: 12px 20px; flex-wrap: wrap; }
+  .site-logo { font-size: 26px; }
+  .site-nav ul { gap: 20px; }
+
+  .hero { grid-template-columns: 1fr; min-height: 0; }
+  .hero__image { min-height: 380px; }
+  .hero__title { padding: 40px 24px; }
+  .hero__title h1 { font-size: 36px; }
+
+  .about { grid-template-columns: 1fr; }
+  .about__text { padding: 40px 24px 48px; }
+  .about__text h2 { font-size: 36px; margin-bottom: 28px; }
+  .about__image { min-height: 320px; }
+
+  .publications { padding: 32px 20px 56px; }
+  .page-title { font-size: 36px; }
+  .publications__grid { grid-template-columns: 1fr; }
+  .publications__image { max-width: 400px; margin: 0 auto; }
+
+  .site-footer__inner { padding: 32px 20px; text-align: center; }
+}

@@ -1,0 +1,27 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+image: /assets/images/julia-booth.jpg
+image_alt: Smiling person at a convention booth holding a colorful event flyer.
+---
+<section class="publications">
+  <h1 class="page-title">Selected Publications</h1>
+  <div class="publications__grid">
+    <div class="publications__image">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}" width="400" height="533">
+    </div>
+    <div class="publications__list">
+      {% for section in site.data.publications %}
+        <h2>{{ section.heading }}</h2>
+        {% for pub in section.items %}
+          <div class="pub">
+            <p>{{ pub.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+            {% for note in pub.notes %}<p>{{ note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endfor %}
+            {% if pub.url %}<p><a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.url }}</a></p>{% endif %}
+          </div>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

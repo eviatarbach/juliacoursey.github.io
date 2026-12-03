@@ -1,0 +1,28 @@
+title: Julia Coursey
+description: Julia Coursey is a writer who often lives near a train station.
+author: Julia Coursey
+
+# For a user site (repo named <username>.github.io) or a custom domain, leave baseurl empty.
+# For a project site (e.g. github.com/<username>/website), set baseurl: "/website".
+url: "https://juliacoursey.com"
+baseurl: ""
+
+# Top navigation, in order
+navigation:
+  - title: Home
+    url: /
+  - title: Publications
+    url: /publications/
+
+permalink: pretty
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - fetch_images.sh
+  - Gemfile
+  - Gemfile.lock
+  - vendor

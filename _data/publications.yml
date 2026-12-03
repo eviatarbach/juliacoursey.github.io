@@ -1,0 +1,39 @@
+# Each section has a heading and a list of items.
+# `citation` and `notes` accept Markdown (*italics*, **bold**). `url` is optional.
+
+- heading: "Clickable Fiction:"
+  items:
+    - citation: '“The Ants.” *DIAGRAM*. December 31, 2022.'
+      url: http://thediagram.com/22_6/coursey.html
+    - citation: '"No Nose" - *Passengers Journal* - June 2021'
+      url: https://www.passengersjournal.com/volume-2-issue-6-prose/#coursey
+    - citation: '"On the Bodily Resurrection of the Dead" - *Booth* - November 2018'
+      notes:
+        - 'Nominated for the *Pushcart* Anthology 2019'
+      url: http://booth.butler.edu/2018/10/05/on-the-bodily-resurrection-of-the-dead/
+    - citation: '"The Conductor" - *Joyland* - October 2017'
+      notes:
+        - '*Wigleaf* Long List 2018'
+      url: http://www.joylandmagazine.com/regions/south/conductor
+    - citation: '“Traduttore, Traditore” - *The Collagist* - August 2017'
+      notes:
+        - 'Forthcoming in *the Anthology of Babel* from punctum books'
+      url: http://thecollagist.com/the-collagist/2017/7/20/traduttore-traditore.html
+    - citation: '“How to Make Friends in Your Late Twenties” - *Psychopomp Magazine* - Winter 2017'
+      notes:
+        - 'Nominated for the *Pushcart* Anthology'
+      url: https://psychopompmag.com/read/current/issue-14-winter-2017/
+
+- heading: "Print Fiction:"
+  items:
+    - citation: '“common ap (1)” - *Moon City Review*. March 2025.'
+    - citation: '“The Thin Girl” - *Sou''wester* - Spring 2020'
+    - citation: '“Cubes” - *Sou''wester* - Spring 2020'
+    - citation: '“The Collectors” - *Gigantic Sequins* 10.1 - Winter 2019'
+    - citation: '“Traduttore, Traditore: Authorial Inconsistencies in the Work of Redondo Panza.” *The Anthology of Babel*, edited by Ed Simon, Punctum Books. Jan. 2020.'
+    - citation: '“The Collectors.” *Best Small Fictions 2019*. Edited by Rilla Askew and Nathan Leslie, Sonder Press. Fall 2019.'
+
+- heading: "Translations:"
+  items:
+    - citation: '"Panni Puskás: Variations on Tolerance" - translation of "Variációk toleranciára" by Panni Puskás from Hungarian to English. *Hungarian Literature Online.* 27th May, 2025.'
+      url: https://hlo.hu/new-work/panni-puskas-variations-on-tolerance.html
